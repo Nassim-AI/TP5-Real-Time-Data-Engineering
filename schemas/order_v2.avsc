@@ -1,0 +1,34 @@
+{
+  "type": "record",
+  "name": "Order",
+  "namespace": "com.ecommerce.events",
+  "doc": "Schéma Avro version 2 pour les commandes e-commerce (ajout du champ currency)",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "Identifiant unique de la commande"
+    },
+    {
+      "name": "userId",
+      "type": "string",
+      "doc": "Identifiant de l'utilisateur"
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Montant de la commande"
+    },
+    {
+      "name": "eventTime",
+      "type": "long",
+      "doc": "Timestamp de l'événement en millisecondes"
+    },
+    {
+      "name": "currency",
+      "type": ["null", "string"],
+      "default": null,
+      "doc": "Devise de la commande (EUR, USD, GBP, etc.). Champ optionnel pour compatibilité backward."
+    }
+  ]
+}

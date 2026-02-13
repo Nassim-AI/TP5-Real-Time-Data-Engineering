@@ -1,0 +1,28 @@
+{
+  "type": "record",
+  "name": "Order",
+  "namespace": "com.ecommerce.events",
+  "doc": "Schéma Avro version 1 pour les commandes e-commerce",
+  "fields": [
+    {
+      "name": "orderId",
+      "type": "string",
+      "doc": "Identifiant unique de la commande"
+    },
+    {
+      "name": "userId",
+      "type": "string",
+      "doc": "Identifiant de l'utilisateur"
+    },
+    {
+      "name": "amount",
+      "type": "double",
+      "doc": "Montant de la commande"
+    },
+    {
+      "name": "eventTime",
+      "type": "long",
+      "doc": "Timestamp de l'événement en millisecondes"
+    }
+  ]
+}
