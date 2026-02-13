@@ -1,5 +1,3 @@
-# TP5 - Scripts pour les étudiants
-
 > 📓 **Rapport du TP** : Les réponses aux questions, résultats et captures d'écran sont dans le fichier `reponses_tp5.ipynb`.
 
 ## 📁 Structure du projet
